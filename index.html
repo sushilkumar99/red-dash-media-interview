@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Real Estate</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.min.css" />
+</head>
+
+<body id="top">
+  <header class="header">
+    <!-- navigation bar -->
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container-md">
+        <a class="navbar-brand fs-1 fw-bold text-white" href="index.html">
+          SK
+        </a>
+        <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse py-3 py-lg-0" id="navbarNav">
+          <ul class="navbar-nav gap-lg-5 ms-lg-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <!-- dropdown -->
+            <!-- <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <span>Services</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+                  <path fill="none" d="M0 0h24v24H0z" />
+                  <path d="M12 13.172l4.95-4.95 1.414 1.414L12 16 5.636 9.636 7.05 8.222z" />
+                </svg>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="cyber-security.html">Cyber Security</a></li>
+                <li><a class="dropdown-item" href="corporate-trainings.html">Corporate Trainings</a>
+                </li>
+                <li><a class="dropdown-item" href="it-consulting.html">IT Consulting</a>
+                </li>
+                <li><a class="dropdown-item" href="web-design-and-development.html">Web Design &
+                    Development</a>
+                </li>
+                <li><a class="dropdown-item" href="managed-it-services.html">Managed IT Services</a>
+                </li>
+                <li><a class="dropdown-item" href="cloud.html">Cloud Services</a>
+                </li>
+                <li><a class="dropdown-item" href="network-solutions.html">Network Solutions</a>
+                </li>
+                <li><a class="dropdown-item" href="system-integration.html">System Integration</a>
+                </li>
+              </ul>
+            </li> -->
+            <li class="nav-item">
+              <a class="nav-link" href="property-list.html">Properties</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Get In Touch</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <section class="banner_top position-relative">
+    <div class="overlay"></div>
+    <div class="container-md">
+      <div class="content">
+        <h1 class="banner_title">
+          Find Your Favorite Property
+        </h1>
+        <div class="card p-4">
+          <form action="">
+            <div class="row g-3">
+              <div class="col-12 col-sm-6 col-lg-3">
+                <select name="" id="" class="form-select">
+                  <option value="" selected disabled>Location</option>
+                  <option value="">Delhi</option>
+                  <option value="">Hariyana</option>
+                  <option value="">Punjab</option>
+                  <option value="">Bihar</option>
+                  <option value="">Faridabad</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-6 col-lg-3">
+                <select name="" id="" class="form-select">
+                  <option selected disabled>Type</option>
+                  <option>Apartment</option>
+                  <option>House</option>
+                  <option>Office</option>
+                  <option>Villa</option>
+                </select>
+
+              </div>
+              <div class="col-12 col-sm-6 col-lg-3">
+                <select name="" id="" class="form-select">
+                  <option value="" selected disabled>Status</option>
+                  <option>For Rent</option>
+                  <option>For Sale</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-6 col-lg-3">
+                <button class="btn btn-primary w-100">Search</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" style="background-color: #F2F7FF;">
+    <div class="container-md my-md-4">
+      <div class="row g-4">
+        <div class="col-12">
+          <h2 class="topic_heading text-center mb-2">Project highlights</h2>
+          <p class="topic__sub_heading text-center text-muted">Duis aute irure dolor in reprehed in volupted velit esse
+            dolore</p>
+        </div>
+        <div class="text-end mb-3">
+          <a href="property-list.html" target="_blank" class="btn btn-sm btn-outline-primary">View all</a>
+        </div>
+      </div>
+
+
+      <div class="owl-carousel owl-theme">
+        <div class="item">
+          <div class="card project_card">
+            <div class="overflow-hidden">
+              <img class="card-img-top" src="img/project-img.jpg" alt="Title" />
+            </div>
+            <div class="card-body">
+              <h5 class="card_title"><a href="property-list.html" target="_blank">Apartment in Long St</a></h5>
+              <p class="card-text fs-14 text-muted">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Commodi, enim?
+              </p>
+              <h4 class="mb-0 price">₹1550<span class="fs-14">/month</span></h4>
+            </div>
+            <div class="card-footer">
+              <div class="row">
+                <div class="col">
+                  <small><span>Bead :</span><br> 2</small>
+                </div>
+                <div class="col">
+                  <small><span>Baths :</span><br> 1</small>
+                </div>
+                <div class="col">
+                  <small><span>Area :</span><br> 1010 sq ft</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card">
+            <div class="overflow-hidden">
+              <img class="card-img-top" src="img/project-img2.jpg" alt="Title" />
+            </div>
+            <div class="card-body">
+              <h5 class="card_title"><a href="property-list.html" target="_blank">Apartment in Faridabad</a></h5>
+              <p class="card-text fs-14 text-muted">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Commodi, enim?
+              </p>
+              <h4 class="mb-0 price">₹1550<span class="fs-14">/month</span></h4>
+            </div>
+            <div class="card-footer">
+              <div class="row">
+                <div class="col">
+                  <small><span>Bead :</span><br> 2</small>
+                </div>
+                <div class="col">
+                  <small><span>Baths :</span><br> 1</small>
+                </div>
+                <div class="col">
+                  <small><span>Area :</span><br> 1010 sq ft</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card">
+            <div class="overflow-hidden">
+              <img class="card-img-top" src="img/project-img3.jpg" alt="Title" />
+            </div>
+            <div class="card-body">
+              <h5 class="card_title"><a href="property-list.html" target="_blank">Villa in Gurgaon</a></h5>
+              <p class="card-text fs-14 text-muted">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Commodi, enim?
+              </p>
+              <h4 class="mb-0 price">₹1550<span class="fs-14">/month</span></h4>
+            </div>
+            <div class="card-footer">
+              <div class="row">
+                <div class="col">
+                  <small><span>Bead :</span><br> 2</small>
+                </div>
+                <div class="col">
+                  <small><span>Baths :</span><br> 1</small>
+                </div>
+                <div class="col">
+                  <small><span>Area :</span><br> 1010 sq ft</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card">
+            <div class="overflow-hidden">
+              <img class="card-img-top"
+                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Title" />
+            </div>
+            <div class="card-body">
+              <h5 class="card_title"><a href="property-list.html" target="_blank">Apartment in Long St</a></h5>
+              <p class="card-text fs-14 text-muted">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Commodi, enim?
+              </p>
+              <h4 class="mb-0 price">₹1550<span class="fs-14">/month</span></h4>
+            </div>
+            <div class="card-footer">
+              <div class="row">
+                <div class="col">
+                  <small><span>Bead :</span><br> 2</small>
+                </div>
+                <div class="col">
+                  <small><span>Baths :</span><br> 1</small>
+                </div>
+                <div class="col">
+                  <small><span>Area :</span><br> 1010 sq ft</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card">
+            <div class="overflow-hidden">
+              <img class="card-img-top"
+                src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Title" />
+            </div>
+            <div class="card-body">
+              <h5 class="card_title"><a href="property-list.html" target="_blank">Apartment in Long St</a></h5>
+              <p class="card-text fs-14 text-muted">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Commodi, enim?
+              </p>
+              <h4 class="mb-0 price">₹1550<span class="fs-14">/month</span></h4>
+            </div>
+            <div class="card-footer">
+              <div class="row">
+                <div class="col">
+                  <small><span>Bead :</span><br> 2</small>
+                </div>
+                <div class="col">
+                  <small><span>Baths :</span><br> 1</small>
+                </div>
+                <div class="col">
+                  <small><span>Area :</span><br> 1010 sq ft</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card">
+            <div class="overflow-hidden">
+              <img class="card-img-top" src="img/project-img.jpg" alt="Title" />
+            </div>
+            <div class="card-body">
+              <h5 class="card_title"><a href="property-list.html" target="_blank">Apartment in Long St</a></h5>
+              <p class="card-text fs-14 text-muted">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Commodi, enim?
+              </p>
+              <h4 class="mb-0 price">₹1550<span class="fs-14">/month</span></h4>
+            </div>
+            <div class="card-footer">
+              <div class="row">
+                <div class="col">
+                  <small><span>Bead :</span><br> 2</small>
+                </div>
+                <div class="col">
+                  <small><span>Baths :</span><br> 1</small>
+                </div>
+                <div class="col">
+                  <small><span>Area :</span><br> 1010 sq ft</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container-md mt-4 mt-xl-5">
+      <div class="row g-4">
+        <div class="col-12">
+          <h2 class="topic_heading text-center mb-2">Our Top Residential Amenities</h2>
+          <p class="topic__sub_heading text-center text-muted">Duis aute irure dolor in reprehed in volupted velit esse
+            dolore</p>
+        </div>
+        <div></div>
+      </div>
+
+      <!-- for large device -->
+      <div class="row mt-5 gx-5 d-none d-sm-flex">
+        <div class="col-6">
+          <div class="timeline d-flex flex-column align-items-end gap-5 text-end">
+            <img src="img/send (4) 1.png" alt="" class="img-fluid d-block timeline_img">
+            <div class="position-relative">
+              <span style="width: 24px; height: 24px;background-color: var(--blue);"
+                class="rounded-circle d-flex align-items-center justify-content-center ms-auto lh-1 mb-1 text-white">2</span>
+              <h6 class="fs-18 mb-0 fw-600 mt-3 mb-1">Safety & Security</h6>
+              <p class="mb-0 line-clamp-2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quasi quo,
+                asperiores quas adipisci error rem alias minima deleniti nihil? Similique nisi, ullam asperiores
+                consequuntur rem facere error sunt praesentium aspernatur.</p>
+            </div>
+            <img src="img/agreement 1.png" alt="" class="img-fluid d-block timeline_img">
+          </div>
+
+          <div class="timeline d-flex flex-column align-items-end gap-5 text-end">
+            <img src="img/send (4) 1.png" alt="" class="img-fluid d-block timeline_img">
+            <div class="position-relative">
+              <span style="width: 24px; height: 24px;background-color: var(--theme-red);"
+                class="rounded-circle d-flex align-items-center justify-content-center ms-auto lh-1 mb-1 text-white">4</span>
+              <h6 class="fs-18 mb-0 fw-600 mt-3 mb-1">Modern Lifestyle</h6>
+              <p class="mb-0 line-clamp-2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quasi quo,
+                asperiores quas adipisci error rem alias minima deleniti nihil? Similique nisi, ullam asperiores
+                consequuntur rem facere error sunt praesentium aspernatur.</p>
+            </div>
+            <img src="img/agreement 1.png" alt="" class="img-fluid d-block timeline_img">
+          </div>
+
+
+        </div>
+
+        <div class="col-6 timeline_track">
+          <div class="timeline d-flex flex-column align-items-start gap-5">
+
+            <div class="position-relative">
+              <span style="width: 24px; height: 24px;background-color: var(--theme-green);"
+                class="rounded-circle d-flex align-items-center justify-content-center lh-1 mb-1 text-white">1</span>
+              <h6 class="fs-18 mb-0 fw-600 mt-3 mb-1">Health & Fitness</h6>
+              <p class="mb-0 line-clamp-2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed blanditiis odio
+                voluptatem inventore, ut molestias modi asperiores quasi quos ab delectus dolorum, </p>
+            </div>
+            <img src="img/quote-request (1) 1.png" alt="" class="img-fluid d-block timeline_img">
+
+
+            <div class="position-relative">
+              <span style="width: 24px; height: 24px;background-color: var(--theme-yellow);"
+                class="rounded-circle d-flex align-items-center justify-content-center lh-1 mb-1 text-white">3</span>
+              <h6 class="fs-18 mb-0 fw-600 mt-3 mb-1">Outdoor Activities</h6>
+              <p class="mb-0 line-clamp-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro possimus
+                explicabo consequuntur eaque! Fugiat enim quisquam nisi, corporis non atque quasi nemo optio alias,
+                voluptatem earum aliquid ipsum ipsa possimus!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- for mobile device -->
+      <div class="row mt-3 gy-4 d-sm-none timeline_track">
+        <div class="col-12 ps-5 mt-1">
+          <div class="timeline d-flex flex-column align-items-start  gap-2">
+
+            <div class="position-relative">
+              <span
+                style="width: 24px; height: 24px;background-color: var(--theme-green);left: -38px;position: absolute;z-index: 1;"
+                class="rounded-circle d-flex align-items-center justify-content-center lh-1 mb-1 text-white">1</span>
+              <h6 class="fs-18 mb-0 fw-600 mb-1">Get a free Quotes</h6>
+              <p class="mb-0 line-clamp-2">Get free quotes from startups, freelancers and professionals on the job that
+                you post.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 ps-5">
+          <div class="timeline d-flex flex-column align-items-start  gap-2">
+
+            <div class="position-relative">
+              <span
+                style="width: 24px; height: 24px;background-color: var(--blue);left: -38px;position: absolute;z-index: 1;"
+                class="rounded-circle d-flex align-items-center justify-content-center lh-1 mb-1 text-white">2</span>
+              <h6 class="fs-18 mb-0 fw-600 mb-1">Get a free Quotes</h6>
+              <p class="mb-0 line-clamp-2">Get free quotes from startups, freelancers and professionals on the job that
+                you post.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 ps-5">
+          <div class="timeline d-flex flex-column align-items-start  gap-2">
+
+            <div class="position-relative">
+              <span
+                style="width: 24px; height: 24px;background-color: var(--theme-yellow);left: -38px;position: absolute;z-index: 1;"
+                class="rounded-circle d-flex align-items-center justify-content-center lh-1 mb-1 text-white">3</span>
+              <h6 class="fs-18 mb-0 fw-600 mb-1">Get a free Quotes</h6>
+              <p class="mb-0 line-clamp-2">Get free quotes from startups, freelancers and professionals on the job that
+                you post.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 ps-5">
+          <div class="timeline d-flex flex-column align-items-start  gap-2">
+
+            <div class="position-relative">
+              <span
+                style="width: 24px; height: 24px;background-color: var(--theme-red);left: -38px;position: absolute;z-index: 1;"
+                class="rounded-circle d-flex align-items-center justify-content-center lh-1 mb-1 text-white">3</span>
+              <h6 class="fs-18 mb-0 fw-600 mb-1">Get a free Quotes</h6>
+              <p class="mb-0 line-clamp-2">Get free quotes from startups, freelancers and professionals on the job that
+                you post.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container-md mt-4 mt-xl-5">
+      <div class="row g-4">
+        <div class="col-12">
+          <h2 class="topic_heading text-center mb-2">Location advantage</h2>
+          <p class="topic__sub_heading text-center text-muted">Duis aute irure dolor in reprehed in volupted velit esse
+            dolore</p>
+        </div>
+        <div></div>
+
+        <div class="col-12">
+          <div class="row gy-4 gy-lg-0">
+            <div class="col-md-6">
+              <img
+                src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="img-fluid" alt="">
+            </div>
+            <div class="col-md-6 align-self-center">
+              <h6 class="fs-4 mb-2 fw-600">Connectivity and Access</h6>
+              <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas consequuntur totam voluptas
+                sint modi perspiciatis nam pariatur placeat aliquam, quam perferendis itaque, explicabo esse dolore
+                nostrum deleniti, minima accusantium reiciendis!</p>
+            </div>
+
+            <div class="col-md-6 d-md-none">
+              <img
+                src="https://images.unsplash.com/photo-1766923518338-7d9f0c99043a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="img-fluid" alt="">
+            </div>
+            <div class="col-md-6 align-self-center">
+              <h6 class="fs-4 mb-2 fw-600">Infrastructure and Amenities</h6>
+              <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas consequuntur totam voluptas
+                sint modi perspiciatis nam pariatur placeat aliquam, quam perferendis itaque, explicabo esse dolore
+                nostrum deleniti, minima accusantium reiciendis!</p>
+            </div>
+            <div class="col-md-6 d-none d-md-block">
+              <img
+                src="https://images.unsplash.com/photo-1766923518338-7d9f0c99043a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="img-fluid" alt="">
+            </div>
+
+            <div class="col-md-6">
+              <img
+                src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="img-fluid" alt="">
+            </div>
+            <div class="col-md-6 align-self-center">
+              <h6 class="fs-4 mb-2 fw-600">Neighborhood and Lifestyle</h6>
+              <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas consequuntur totam voluptas
+                sint modi perspiciatis nam pariatur placeat aliquam, quam perferendis itaque, explicabo esse dolore
+                nostrum deleniti, minima accusantium reiciendis!</p>
+            </div>
+
+            <div class="col-md-6 d-md-none">
+              <img
+                src="https://images.unsplash.com/photo-1766923518338-7d9f0c99043a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="img-fluid" alt="">
+            </div>
+            <div class="col-md-6 align-self-center">
+              <h6 class="fs-4 mb-2 fw-600">Future Development Prospects</h6>
+              <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas consequuntur totam voluptas
+                sint modi perspiciatis nam pariatur placeat aliquam, quam perferendis itaque, explicabo esse dolore
+                nostrum deleniti, minima accusantium reiciendis!</p>
+            </div>
+            <div class="col-md-6 col-md-6 d-none d-md-block">
+              <img
+                src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="img-fluid" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 testimonials" style="background-color: #F2F7FF;">
+    <div class="container-md my-md-4">
+      <div class="row g-4">
+        <div class="col-12">
+          <h2 class="topic_heading text-center mb-2"> Our Testimonials</h2>
+          <p class="topic__sub_heading text-center text-muted">Duis aute irure dolor in reprehed in volupted velit esse
+            dolore</p>
+        </div>
+        <div></div>
+      </div>
+
+
+      <div class="owl-carousel owl-theme">
+        <div class="item">
+          <div class="card project_card border-0 p-4" id="card">
+            <div class="overflow-hidden mx-auto">
+              <img class="card-img-top object-fit-cover" src="img/user.png" alt="Title" style="object-position: top;" />
+            </div>
+            <div class="card-body text-center pb-0">
+              <h5 class="card_title mb-1"><a href="#">Ryan sharma</a></h5>
+              <p class="card-text small text-muted">
+                Real Estate Broker
+              </p>
+              <div class="d-flex align-items-lg-center justify-content-center gap-4 social_media">
+                <!-- linkdin -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="15" viewBox="0 0 16 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M10.7658 5.05859C11.8759 5.05859 12.9404 5.49955 13.7253 6.28446C14.5103 7.06937 14.9512 8.13393 14.9512 9.24396V14.1269H12.161V9.24396C12.161 8.87395 12.014 8.5191 11.7523 8.25746C11.4907 7.99582 11.1359 7.84884 10.7658 7.84884C10.3958 7.84884 10.041 7.99582 9.77934 8.25746C9.5177 8.5191 9.37072 8.87395 9.37072 9.24396V14.1269H6.58047V9.24396C6.58047 8.13393 7.02143 7.06937 7.80634 6.28446C8.59125 5.49955 9.65581 5.05859 10.7658 5.05859V5.05859Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M3.79024 5.7561H1V14.1268H3.79024V5.7561Z" stroke="white" stroke-width="1.04634"
+                      stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M2.39512 3.66341C3.16563 3.66341 3.79024 3.0388 3.79024 2.26829C3.79024 1.49779 3.16563 0.873169 2.39512 0.873169C1.62462 0.873169 1 1.49779 1 2.26829C1 3.0388 1.62462 3.66341 2.39512 3.66341Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- tweeter -->
+                <a href="" class="btn-link">
+                  <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M15.9903 1.27533C15.3223 1.74651 14.5827 2.10689 13.7999 2.34259C13.3798 1.85954 12.8215 1.51716 12.2004 1.36177C11.5794 1.20638 10.9256 1.24547 10.3275 1.47375C9.72942 1.70203 9.21586 2.10849 8.85629 2.63816C8.49673 3.16783 8.30851 3.79515 8.31709 4.43528V5.13284C7.09122 5.16462 5.87652 4.89275 4.78116 4.34142C3.68581 3.79009 2.7438 2.97642 2.03904 1.97289C2.03904 1.97289 -0.751201 8.25093 5.52685 11.0412C4.09024 12.0163 2.37886 12.5053 0.643921 12.4363C6.92197 15.9241 14.5951 12.4363 14.5951 4.41435C14.5945 4.22005 14.5758 4.02622 14.5393 3.83537C15.2513 3.13327 15.7537 2.24683 15.9903 1.27533V1.27533Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+
+                <!-- facebook -->
+                <a href="" class="btn-link">
+                  <svg width="9" height="16" viewBox="0 0 9 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M8.35615 1.17566H6.26347C5.33845 1.17566 4.45131 1.54312 3.79722 2.19721C3.14313 2.8513 2.77567 3.73844 2.77567 4.66346V6.75615H0.682983V9.54639H2.77567V15.1269H5.56591V9.54639H7.65859L8.35615 6.75615H5.56591V4.66346C5.56591 4.47846 5.6394 4.30103 5.77022 4.17021C5.90104 4.0394 6.07847 3.9659 6.26347 3.9659H8.35615V1.17566Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- instagram -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11.5122 0.873169H4.53663C2.61037 0.873169 1.04883 2.43471 1.04883 4.36097V11.3366C1.04883 13.2628 2.61037 14.8244 4.53663 14.8244H11.5122C13.4385 14.8244 15 13.2628 15 11.3366V4.36097C15 2.43471 13.4385 0.873169 11.5122 0.873169Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M10.8146 7.40941C10.9007 7.98995 10.8016 8.58285 10.5313 9.10379C10.261 9.62473 9.83327 10.0472 9.30904 10.311C8.78481 10.5749 8.19073 10.6667 7.61129 10.5735C7.03185 10.4803 6.49657 10.2067 6.08157 9.79169C5.66658 9.3767 5.39301 8.84141 5.29977 8.26197C5.20653 7.68254 5.29837 7.08845 5.56223 6.56422C5.82609 6.03999 6.24853 5.61231 6.76947 5.342C7.29041 5.0717 7.88332 4.97254 8.46386 5.05863C9.05603 5.14644 9.60427 5.42238 10.0276 5.84569C10.4509 6.269 10.7268 6.81723 10.8146 7.40941Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.861 4.01221H11.8676" stroke="white" stroke-width="1.04634" stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="card project_card border-0 p-4" id="card">
+            <div class="overflow-hidden mx-auto">
+              <img class="card-img-top object-fit-cover" src="img/user.png" alt="Title" style="object-position: top;" />
+            </div>
+            <div class="card-body text-center pb-0">
+              <h5 class="card_title mb-1"><a href="#">Ryan sharma</a></h5>
+              <p class="card-text small text-muted">
+                Real Estate Broker
+              </p>
+              <div class="d-flex align-items-lg-center justify-content-center gap-4 social_media">
+                <!-- linkdin -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="15" viewBox="0 0 16 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M10.7658 5.05859C11.8759 5.05859 12.9404 5.49955 13.7253 6.28446C14.5103 7.06937 14.9512 8.13393 14.9512 9.24396V14.1269H12.161V9.24396C12.161 8.87395 12.014 8.5191 11.7523 8.25746C11.4907 7.99582 11.1359 7.84884 10.7658 7.84884C10.3958 7.84884 10.041 7.99582 9.77934 8.25746C9.5177 8.5191 9.37072 8.87395 9.37072 9.24396V14.1269H6.58047V9.24396C6.58047 8.13393 7.02143 7.06937 7.80634 6.28446C8.59125 5.49955 9.65581 5.05859 10.7658 5.05859V5.05859Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M3.79024 5.7561H1V14.1268H3.79024V5.7561Z" stroke="white" stroke-width="1.04634"
+                      stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M2.39512 3.66341C3.16563 3.66341 3.79024 3.0388 3.79024 2.26829C3.79024 1.49779 3.16563 0.873169 2.39512 0.873169C1.62462 0.873169 1 1.49779 1 2.26829C1 3.0388 1.62462 3.66341 2.39512 3.66341Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- tweeter -->
+                <a href="" class="btn-link">
+                  <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M15.9903 1.27533C15.3223 1.74651 14.5827 2.10689 13.7999 2.34259C13.3798 1.85954 12.8215 1.51716 12.2004 1.36177C11.5794 1.20638 10.9256 1.24547 10.3275 1.47375C9.72942 1.70203 9.21586 2.10849 8.85629 2.63816C8.49673 3.16783 8.30851 3.79515 8.31709 4.43528V5.13284C7.09122 5.16462 5.87652 4.89275 4.78116 4.34142C3.68581 3.79009 2.7438 2.97642 2.03904 1.97289C2.03904 1.97289 -0.751201 8.25093 5.52685 11.0412C4.09024 12.0163 2.37886 12.5053 0.643921 12.4363C6.92197 15.9241 14.5951 12.4363 14.5951 4.41435C14.5945 4.22005 14.5758 4.02622 14.5393 3.83537C15.2513 3.13327 15.7537 2.24683 15.9903 1.27533V1.27533Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+
+                <!-- facebook -->
+                <a href="" class="btn-link">
+                  <svg width="9" height="16" viewBox="0 0 9 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M8.35615 1.17566H6.26347C5.33845 1.17566 4.45131 1.54312 3.79722 2.19721C3.14313 2.8513 2.77567 3.73844 2.77567 4.66346V6.75615H0.682983V9.54639H2.77567V15.1269H5.56591V9.54639H7.65859L8.35615 6.75615H5.56591V4.66346C5.56591 4.47846 5.6394 4.30103 5.77022 4.17021C5.90104 4.0394 6.07847 3.9659 6.26347 3.9659H8.35615V1.17566Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- instagram -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11.5122 0.873169H4.53663C2.61037 0.873169 1.04883 2.43471 1.04883 4.36097V11.3366C1.04883 13.2628 2.61037 14.8244 4.53663 14.8244H11.5122C13.4385 14.8244 15 13.2628 15 11.3366V4.36097C15 2.43471 13.4385 0.873169 11.5122 0.873169Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M10.8146 7.40941C10.9007 7.98995 10.8016 8.58285 10.5313 9.10379C10.261 9.62473 9.83327 10.0472 9.30904 10.311C8.78481 10.5749 8.19073 10.6667 7.61129 10.5735C7.03185 10.4803 6.49657 10.2067 6.08157 9.79169C5.66658 9.3767 5.39301 8.84141 5.29977 8.26197C5.20653 7.68254 5.29837 7.08845 5.56223 6.56422C5.82609 6.03999 6.24853 5.61231 6.76947 5.342C7.29041 5.0717 7.88332 4.97254 8.46386 5.05863C9.05603 5.14644 9.60427 5.42238 10.0276 5.84569C10.4509 6.269 10.7268 6.81723 10.8146 7.40941Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.861 4.01221H11.8676" stroke="white" stroke-width="1.04634" stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card border-0 p-4" id="card">
+            <div class="overflow-hidden mx-auto">
+              <img class="card-img-top object-fit-cover" src="img/user.png" alt="Title" style="object-position: top;" />
+            </div>
+            <div class="card-body text-center pb-0">
+              <h5 class="card_title mb-1"><a href="#">Ryan sharma</a></h5>
+              <p class="card-text small text-muted">
+                Real Estate Broker
+              </p>
+              <div class="d-flex align-items-lg-center justify-content-center gap-4 social_media">
+                <!-- linkdin -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="15" viewBox="0 0 16 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M10.7658 5.05859C11.8759 5.05859 12.9404 5.49955 13.7253 6.28446C14.5103 7.06937 14.9512 8.13393 14.9512 9.24396V14.1269H12.161V9.24396C12.161 8.87395 12.014 8.5191 11.7523 8.25746C11.4907 7.99582 11.1359 7.84884 10.7658 7.84884C10.3958 7.84884 10.041 7.99582 9.77934 8.25746C9.5177 8.5191 9.37072 8.87395 9.37072 9.24396V14.1269H6.58047V9.24396C6.58047 8.13393 7.02143 7.06937 7.80634 6.28446C8.59125 5.49955 9.65581 5.05859 10.7658 5.05859V5.05859Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M3.79024 5.7561H1V14.1268H3.79024V5.7561Z" stroke="white" stroke-width="1.04634"
+                      stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M2.39512 3.66341C3.16563 3.66341 3.79024 3.0388 3.79024 2.26829C3.79024 1.49779 3.16563 0.873169 2.39512 0.873169C1.62462 0.873169 1 1.49779 1 2.26829C1 3.0388 1.62462 3.66341 2.39512 3.66341Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- tweeter -->
+                <a href="" class="btn-link">
+                  <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M15.9903 1.27533C15.3223 1.74651 14.5827 2.10689 13.7999 2.34259C13.3798 1.85954 12.8215 1.51716 12.2004 1.36177C11.5794 1.20638 10.9256 1.24547 10.3275 1.47375C9.72942 1.70203 9.21586 2.10849 8.85629 2.63816C8.49673 3.16783 8.30851 3.79515 8.31709 4.43528V5.13284C7.09122 5.16462 5.87652 4.89275 4.78116 4.34142C3.68581 3.79009 2.7438 2.97642 2.03904 1.97289C2.03904 1.97289 -0.751201 8.25093 5.52685 11.0412C4.09024 12.0163 2.37886 12.5053 0.643921 12.4363C6.92197 15.9241 14.5951 12.4363 14.5951 4.41435C14.5945 4.22005 14.5758 4.02622 14.5393 3.83537C15.2513 3.13327 15.7537 2.24683 15.9903 1.27533V1.27533Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+
+                <!-- facebook -->
+                <a href="" class="btn-link">
+                  <svg width="9" height="16" viewBox="0 0 9 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M8.35615 1.17566H6.26347C5.33845 1.17566 4.45131 1.54312 3.79722 2.19721C3.14313 2.8513 2.77567 3.73844 2.77567 4.66346V6.75615H0.682983V9.54639H2.77567V15.1269H5.56591V9.54639H7.65859L8.35615 6.75615H5.56591V4.66346C5.56591 4.47846 5.6394 4.30103 5.77022 4.17021C5.90104 4.0394 6.07847 3.9659 6.26347 3.9659H8.35615V1.17566Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- instagram -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11.5122 0.873169H4.53663C2.61037 0.873169 1.04883 2.43471 1.04883 4.36097V11.3366C1.04883 13.2628 2.61037 14.8244 4.53663 14.8244H11.5122C13.4385 14.8244 15 13.2628 15 11.3366V4.36097C15 2.43471 13.4385 0.873169 11.5122 0.873169Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M10.8146 7.40941C10.9007 7.98995 10.8016 8.58285 10.5313 9.10379C10.261 9.62473 9.83327 10.0472 9.30904 10.311C8.78481 10.5749 8.19073 10.6667 7.61129 10.5735C7.03185 10.4803 6.49657 10.2067 6.08157 9.79169C5.66658 9.3767 5.39301 8.84141 5.29977 8.26197C5.20653 7.68254 5.29837 7.08845 5.56223 6.56422C5.82609 6.03999 6.24853 5.61231 6.76947 5.342C7.29041 5.0717 7.88332 4.97254 8.46386 5.05863C9.05603 5.14644 9.60427 5.42238 10.0276 5.84569C10.4509 6.269 10.7268 6.81723 10.8146 7.40941Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.861 4.01221H11.8676" stroke="white" stroke-width="1.04634" stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card border-0 p-4" id="card">
+            <div class="overflow-hidden mx-auto">
+              <img class="card-img-top object-fit-cover" src="img/user.png" alt="Title" style="object-position: top;" />
+            </div>
+            <div class="card-body text-center pb-0">
+              <h5 class="card_title mb-1"><a href="#">Ryan sharma</a></h5>
+              <p class="card-text small text-muted">
+                Real Estate Broker
+              </p>
+              <div class="d-flex align-items-lg-center justify-content-center gap-4 social_media">
+                <!-- linkdin -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="15" viewBox="0 0 16 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M10.7658 5.05859C11.8759 5.05859 12.9404 5.49955 13.7253 6.28446C14.5103 7.06937 14.9512 8.13393 14.9512 9.24396V14.1269H12.161V9.24396C12.161 8.87395 12.014 8.5191 11.7523 8.25746C11.4907 7.99582 11.1359 7.84884 10.7658 7.84884C10.3958 7.84884 10.041 7.99582 9.77934 8.25746C9.5177 8.5191 9.37072 8.87395 9.37072 9.24396V14.1269H6.58047V9.24396C6.58047 8.13393 7.02143 7.06937 7.80634 6.28446C8.59125 5.49955 9.65581 5.05859 10.7658 5.05859V5.05859Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M3.79024 5.7561H1V14.1268H3.79024V5.7561Z" stroke="white" stroke-width="1.04634"
+                      stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M2.39512 3.66341C3.16563 3.66341 3.79024 3.0388 3.79024 2.26829C3.79024 1.49779 3.16563 0.873169 2.39512 0.873169C1.62462 0.873169 1 1.49779 1 2.26829C1 3.0388 1.62462 3.66341 2.39512 3.66341Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- tweeter -->
+                <a href="" class="btn-link">
+                  <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M15.9903 1.27533C15.3223 1.74651 14.5827 2.10689 13.7999 2.34259C13.3798 1.85954 12.8215 1.51716 12.2004 1.36177C11.5794 1.20638 10.9256 1.24547 10.3275 1.47375C9.72942 1.70203 9.21586 2.10849 8.85629 2.63816C8.49673 3.16783 8.30851 3.79515 8.31709 4.43528V5.13284C7.09122 5.16462 5.87652 4.89275 4.78116 4.34142C3.68581 3.79009 2.7438 2.97642 2.03904 1.97289C2.03904 1.97289 -0.751201 8.25093 5.52685 11.0412C4.09024 12.0163 2.37886 12.5053 0.643921 12.4363C6.92197 15.9241 14.5951 12.4363 14.5951 4.41435C14.5945 4.22005 14.5758 4.02622 14.5393 3.83537C15.2513 3.13327 15.7537 2.24683 15.9903 1.27533V1.27533Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+
+                <!-- facebook -->
+                <a href="" class="btn-link">
+                  <svg width="9" height="16" viewBox="0 0 9 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M8.35615 1.17566H6.26347C5.33845 1.17566 4.45131 1.54312 3.79722 2.19721C3.14313 2.8513 2.77567 3.73844 2.77567 4.66346V6.75615H0.682983V9.54639H2.77567V15.1269H5.56591V9.54639H7.65859L8.35615 6.75615H5.56591V4.66346C5.56591 4.47846 5.6394 4.30103 5.77022 4.17021C5.90104 4.0394 6.07847 3.9659 6.26347 3.9659H8.35615V1.17566Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- instagram -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11.5122 0.873169H4.53663C2.61037 0.873169 1.04883 2.43471 1.04883 4.36097V11.3366C1.04883 13.2628 2.61037 14.8244 4.53663 14.8244H11.5122C13.4385 14.8244 15 13.2628 15 11.3366V4.36097C15 2.43471 13.4385 0.873169 11.5122 0.873169Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M10.8146 7.40941C10.9007 7.98995 10.8016 8.58285 10.5313 9.10379C10.261 9.62473 9.83327 10.0472 9.30904 10.311C8.78481 10.5749 8.19073 10.6667 7.61129 10.5735C7.03185 10.4803 6.49657 10.2067 6.08157 9.79169C5.66658 9.3767 5.39301 8.84141 5.29977 8.26197C5.20653 7.68254 5.29837 7.08845 5.56223 6.56422C5.82609 6.03999 6.24853 5.61231 6.76947 5.342C7.29041 5.0717 7.88332 4.97254 8.46386 5.05863C9.05603 5.14644 9.60427 5.42238 10.0276 5.84569C10.4509 6.269 10.7268 6.81723 10.8146 7.40941Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.861 4.01221H11.8676" stroke="white" stroke-width="1.04634" stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="card project_card border-0 p-4" id="card">
+            <div class="overflow-hidden mx-auto">
+              <img class="card-img-top object-fit-cover" src="img/user.png" alt="Title" style="object-position: top;" />
+            </div>
+            <div class="card-body text-center pb-0">
+              <h5 class="card_title mb-1"><a href="#">Ryan sharma</a></h5>
+              <p class="card-text small text-muted">
+                Real Estate Broker
+              </p>
+              <div class="d-flex align-items-lg-center justify-content-center gap-4 social_media">
+                <!-- linkdin -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="15" viewBox="0 0 16 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M10.7658 5.05859C11.8759 5.05859 12.9404 5.49955 13.7253 6.28446C14.5103 7.06937 14.9512 8.13393 14.9512 9.24396V14.1269H12.161V9.24396C12.161 8.87395 12.014 8.5191 11.7523 8.25746C11.4907 7.99582 11.1359 7.84884 10.7658 7.84884C10.3958 7.84884 10.041 7.99582 9.77934 8.25746C9.5177 8.5191 9.37072 8.87395 9.37072 9.24396V14.1269H6.58047V9.24396C6.58047 8.13393 7.02143 7.06937 7.80634 6.28446C8.59125 5.49955 9.65581 5.05859 10.7658 5.05859V5.05859Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M3.79024 5.7561H1V14.1268H3.79024V5.7561Z" stroke="white" stroke-width="1.04634"
+                      stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M2.39512 3.66341C3.16563 3.66341 3.79024 3.0388 3.79024 2.26829C3.79024 1.49779 3.16563 0.873169 2.39512 0.873169C1.62462 0.873169 1 1.49779 1 2.26829C1 3.0388 1.62462 3.66341 2.39512 3.66341Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- tweeter -->
+                <a href="" class="btn-link">
+                  <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M15.9903 1.27533C15.3223 1.74651 14.5827 2.10689 13.7999 2.34259C13.3798 1.85954 12.8215 1.51716 12.2004 1.36177C11.5794 1.20638 10.9256 1.24547 10.3275 1.47375C9.72942 1.70203 9.21586 2.10849 8.85629 2.63816C8.49673 3.16783 8.30851 3.79515 8.31709 4.43528V5.13284C7.09122 5.16462 5.87652 4.89275 4.78116 4.34142C3.68581 3.79009 2.7438 2.97642 2.03904 1.97289C2.03904 1.97289 -0.751201 8.25093 5.52685 11.0412C4.09024 12.0163 2.37886 12.5053 0.643921 12.4363C6.92197 15.9241 14.5951 12.4363 14.5951 4.41435C14.5945 4.22005 14.5758 4.02622 14.5393 3.83537C15.2513 3.13327 15.7537 2.24683 15.9903 1.27533V1.27533Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+
+                <!-- facebook -->
+                <a href="" class="btn-link">
+                  <svg width="9" height="16" viewBox="0 0 9 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M8.35615 1.17566H6.26347C5.33845 1.17566 4.45131 1.54312 3.79722 2.19721C3.14313 2.8513 2.77567 3.73844 2.77567 4.66346V6.75615H0.682983V9.54639H2.77567V15.1269H5.56591V9.54639H7.65859L8.35615 6.75615H5.56591V4.66346C5.56591 4.47846 5.6394 4.30103 5.77022 4.17021C5.90104 4.0394 6.07847 3.9659 6.26347 3.9659H8.35615V1.17566Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+
+                <!-- instagram -->
+                <a href="" class="btn-link">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11.5122 0.873169H4.53663C2.61037 0.873169 1.04883 2.43471 1.04883 4.36097V11.3366C1.04883 13.2628 2.61037 14.8244 4.53663 14.8244H11.5122C13.4385 14.8244 15 13.2628 15 11.3366V4.36097C15 2.43471 13.4385 0.873169 11.5122 0.873169Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path
+                      d="M10.8146 7.40941C10.9007 7.98995 10.8016 8.58285 10.5313 9.10379C10.261 9.62473 9.83327 10.0472 9.30904 10.311C8.78481 10.5749 8.19073 10.6667 7.61129 10.5735C7.03185 10.4803 6.49657 10.2067 6.08157 9.79169C5.66658 9.3767 5.39301 8.84141 5.29977 8.26197C5.20653 7.68254 5.29837 7.08845 5.56223 6.56422C5.82609 6.03999 6.24853 5.61231 6.76947 5.342C7.29041 5.0717 7.88332 4.97254 8.46386 5.05863C9.05603 5.14644 9.60427 5.42238 10.0276 5.84569C10.4509 6.269 10.7268 6.81723 10.8146 7.40941Z"
+                      stroke="white" stroke-width="1.04634" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.861 4.01221H11.8676" stroke="white" stroke-width="1.04634" stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container-md">
+
+      <div class="row">
+        <div class="col-md-6 d-none d-md-block"
+          style="background-image: url('https://plus.unsplash.com/premium_photo-1663045532868-ac9eb966ff91?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        </div>
+
+        <div class="col-md-6">
+          <div class="p-5">
+            <h2 class="mb-1 fs-5">Have Question? Write a Message</h2>
+            <p class="mb-4 small text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis ratione
+              error eius dicta ipsam eaque, dignissimos iure dolorum ab culpa.</p>
+            <form action="" class="mt-3">
+              <div class="row" style="row-gap: 1rem;">
+                <div class="col-12">
+                  <input type="text" class="form-control" placeholder="Name*">
+                </div>
+                <div class="col-12">
+                  <input type="email" class="form-control" placeholder="Email*">
+                </div>
+                <div class="col-12">
+                  <input type="number" class="form-control" placeholder="Phone No*">
+                </div>
+                <div class="col-12">
+                  <select name="" id="" class="form-select">
+                    <option value="" selected="">City</option>
+                    <option value="">Delhi</option>
+                    <option value="">Bihar</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <div class="form-group mb-0 position-relative">
+                    <label for="message" class="float_label fw-500 mb-0">Message*</label>
+                    <textarea name="" id="message" cols="30" rows="3" class="form-control"></textarea>
+                  </div>
+                </div>
+                <div class="col-12 text-end">
+                  <button class="btn btn-primary px-3 py-2 px-xl-4">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="company_map_location mt-5">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.883732279016!2d77.20089771445733!3d28.663199789444455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d03d2e32b8b3b%3A0x82fa2b6b795ab600!2sIraitech%20%7C%20Software%20Development%20Company!5e0!3m2!1sen!2sin!4v1675667542706!5m2!1sen!2sin"
+      width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+
+  <div class="button_warpper shadow" id="scrollToTopBtn">
+    <a href="#top" class="btn bottom_to_top_btn p-0" >
+      <!-- arrow -->
+      <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+        <path fill="none" d="M0 0h24v24H0z"></path>
+        <path d="M12 13.172l4.95-4.95 1.414 1.414L12 16 5.636 9.636 7.05 8.222z"></path>
+      </svg>
+      <span class="effect"></span>
+    </a>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+    integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+    integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+    crossorigin="anonymous"></script>
+
+
+  <script>
+    $('.owl-carousel').owlCarousel({
+      loop: true,
+      margin: 16,
+      nav: false,
+      autoplay: true,
+      autoplayTimeout: 3000,
+
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 3
+        },
+        1200: {
+          items: 3
+        },
+        1400: {
+          items: 4
+        }
+      }
+    });
+
+
+    window.onscroll = function () {
+      const btn = document.getElementById("scrollToTopBtn");
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+
+  </script>
+</body>
+
+</html>
